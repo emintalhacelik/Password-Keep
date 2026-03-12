@@ -1,0 +1,10 @@
+{
+  "auto_lock_minutes": 5,
+  "clipboard_clear_seconds": 30,
+  "max_failed_attempts": 3,
+  "password_reminder_days": 90,
+  "theme": "dark",
+  "color_theme": "blue",
+  "auto_backup": true,
+  "language": "tr"
+}
